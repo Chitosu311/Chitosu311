@@ -2,11 +2,12 @@
 ### "💻Anywhere I open my laptop becomes my workspace."
 
 - 이사람 어디에 살아요? -> 한국
-- 이사람 뭐해요? -> 몰라요
-- 이사람 뭐 배워요? -> 나도 지금 내가 뭘 배우고 있는지 모르겠어요ㅠ
+- 이사람 뭐해요? -> 내 웹사이트 만들어요.
+- 이사람 뭐 배워요? -> AI와 함께 코딩하기.
+- 이사람 뭐써요? -> Thinkpad&Desktop
 
-### 2026/01/03 Added
-- 오픈소스로 배포된걸 이것저것 만져보고 있어요...
+### 2026/12/31
+연말은 준비해요! 😄
 
 <!--
 **Chitosu311/Chitosu311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
